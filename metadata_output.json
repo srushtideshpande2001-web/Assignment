@@ -1,0 +1,43 @@
+{
+    "Id": {
+        "data_type": "int",
+        "max_length": 2,
+        "special_characters": []
+    },
+    " Name": {
+        "data_type": "string",
+        "max_length": 7,
+        "special_characters": []
+    },
+    " Age": {
+        "data_type": "int",
+        "max_length": 2,
+        "special_characters": []
+    },
+    " Education": {
+        "data_type": "string",
+        "max_length": 17,
+        "special_characters": [
+            " "
+        ]
+    },
+    " Hobby": {
+        "data_type": "string",
+        "max_length": 9,
+        "special_characters": [
+            "-"
+        ]
+    },
+    " City": {
+        "data_type": "string",
+        "max_length": 7,
+        "special_characters": []
+    },
+    " Gmail": {
+        "data_type": "string",
+        "max_length": 11,
+        "special_characters": [
+            "@"
+        ]
+    }
+}
